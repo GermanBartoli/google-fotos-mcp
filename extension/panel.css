@@ -1,0 +1,180 @@
+:root {
+  color-scheme: light;
+  font: 14px/1.45 "Segoe UI", system-ui, sans-serif;
+  color: #191b3e;
+  background: #fff;
+  --acento: #5039d7;
+  --secundario: #525773;
+  --fondo: #f4f3ff;
+  --borde: #e1dffc;
+  --indicador: #706e8f;
+}
+
+body {
+  box-sizing: border-box;
+  width: 354px;
+  padding: 20px;
+  margin: 0;
+}
+
+header, footer, button, h2, a {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+h1, h2, p {
+  margin: 0;
+}
+
+h1 {
+  font-size: 19px;
+  letter-spacing: -.5px;
+  line-height: 1.28;
+}
+
+h2 {
+  font-size: 15px;
+  line-height: 1.35;
+}
+
+p {
+  color: var(--secundario);
+  font-size: 13px;
+  margin-top: 2px;
+  overflow-wrap: anywhere;
+}
+
+main {
+  margin: 18px 0;
+}
+
+section {
+  border-radius: 15px;
+  padding: 16px;
+  background: var(--fondo);
+  border: 1px solid var(--borde);
+}
+
+section h2::before {
+  content: "";
+  width: 8px;
+  height: 8px;
+  margin-left: 3px;
+  border-radius: 50%;
+  background: var(--indicador);
+  box-shadow: 0 0 0 4px color-mix(in srgb, var(--indicador) 14%, transparent);
+}
+
+section p {
+  margin-top: 8px;
+  color: #414563;
+  font-size: 14px;
+}
+
+[hidden] {
+  display: none;
+}
+
+svg {
+  flex: none;
+  width: 18px;
+  height: 18px;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  fill: none;
+}
+
+a {
+  color: #4630c6;
+  margin-top: 9px;
+  width: fit-content;
+  min-height: 24px;
+  gap: 3px;
+  font-size: 13px;
+  font-weight: 650;
+  text-underline-offset: 3px;
+}
+
+a svg {
+  width: 15px;
+  height: 15px;
+}
+
+button {
+  width: 100%;
+  justify-content: center;
+  min-height: 44px;
+  margin-top: 12px;
+  border: 1px solid var(--acento);
+  background: var(--acento);
+  color: #fff;
+  border-radius: 12px;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  gap: 9px;
+}
+
+button:disabled {
+  background: #676789;
+  border-color: transparent;
+  cursor: wait;
+}
+
+button:hover:enabled {
+  background: #3d2aa9;
+}
+
+button:focus-visible, a:focus-visible {
+  outline: 3px solid #1c51b0;
+  outline-offset: 3px;
+}
+
+footer {
+  align-items: flex-start;
+  gap: 9px;
+}
+
+footer svg {
+  margin-top: 1px;
+  color: #087560;
+  width: 19px;
+  height: 19px;
+}
+
+footer h2 {
+  font-size: 14px;
+}
+
+[data-estado="activo"] {
+  --fondo: #effbf8;
+  --borde: #c6eee5;
+  --indicador: #06836a;
+}
+
+[data-estado="activo"] button {
+  background: #fff;
+  border-color: #d1cdee;
+  color: #4432b9;
+}
+
+[data-estado="activo"] button:hover {
+  background: #f4f3ff;
+}
+
+[data-estado="activo"] button svg {
+  display: none;
+}
+
+[data-estado="conectando"] {
+  --indicador: var(--acento);
+}
+
+[data-estado="error"] {
+  --fondo: #fff5f2;
+  --borde: #ffd7cc;
+  --indicador: #c53c23;
+}

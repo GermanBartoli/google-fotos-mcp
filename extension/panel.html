@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="es-AR">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Google Fotos MCP</title>
+    <link rel="stylesheet" href="panel.css">
+    <script type="module" src="panel.js"></script>
+  </head>
+  <body data-estado="conectando">
+    <header>
+      <img src="icono128.png" width="44" height="44" alt="">
+      <div>
+        <h1>Google Fotos MCP</h1>
+        <p>Conexión local con Codex</p>
+      </div>
+    </header>
+    <main>
+      <section aria-labelledby="estado">
+        <div role="status" aria-atomic="true">
+          <h2 id="estado">Comprobando conexión…</h2>
+          <p id="detalle"></p>
+        </div>
+        <a id="abrir" href="https://photos.google.com/" target="_blank" rel="noopener noreferrer" hidden>
+          Abrir Google Fotos
+          <svg aria-hidden="true" viewBox="0 0 24 24">
+            <path d="M6 18 18 6M6 6h12v12"/>
+          </svg>
+        </a>
+      </section>
+      <button disabled>
+        <svg aria-hidden="true" viewBox="0 0 24 24">
+          <path d="M10 14a5 5 0 0 0 7 0l3-3a5 5 0 0 0-7-7l-2 2M14 10a5 5 0 0 0-7 0l-3 3a5 5 0 0 0 7 7l2-2"/>
+        </svg>
+        <span>Conectar con Codex</span>
+      </button>
+    </main>
+    <footer>
+      <svg aria-hidden="true" viewBox="0 0 24 24">
+        <path d="M12 2 4 5v6q0 7 8 11 8-4 8-11V5Z"/>
+        <path d="m9 12 2 2 4-4"/>
+      </svg>
+      <div>
+        <h2>Solo lectura y descarga</h2>
+        <p>Codex no puede editar ni eliminar fotos con esta extensión.</p>
+      </div>
+    </footer>
+  </body>
+</html>

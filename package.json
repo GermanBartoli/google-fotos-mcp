@@ -1,6 +1,6 @@
 {
   "name": "google-fotos-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Consulta y descarga desde Google Fotos para Codex en Windows",
   "private": true,
   "license": "MIT",
@@ -13,7 +13,7 @@
     "build": "node servidor/verificar.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "zod": "4.6.7"
   }
 }

@@ -1,6 +1,6 @@
 {
   "name": "google-fotos-mcp",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Consulta y descarga desde Google Fotos para Codex en Windows",
   "private": true,
   "license": "MIT",

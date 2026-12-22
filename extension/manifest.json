@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "minimum_chrome_version": "120",
   "name": "Google Fotos MCP",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Conectá una pestaña de Google Fotos con Codex para consultar y descargar imágenes y videos. Integración independiente.",
   "key": "MIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA2nXFmA+/uAEbU0UXMrucWbKMZAv6XVUzyd0pnFmImP8nntEIxUutSvcAe953xfoZ9fKwmihyJhF2RaeTPR/IcyDpOF192N/Bxv/FjB0C9Fzte/MA+BKe2wXZ+NAd3y9aT6W7k+FSdS2N+G41CQ5529+CbkzeL367B5Pws02VTH/F0NmcYpcqWa28s/PTustjZSQFsVGUx5nuQNYb6IkFoLn2Er7kb/PATODY3rBBawwRcgZPWDP/+vt/lr8FHrS/8BO4zOhRJ52wPqe7G3y1gz0lM+Jf9x09W5mph7x/dESBSYQzdTAv7aj+3X80wcSjcltKmudOIVSsRQVZv/0BNQIDAQAB",
   "permissions": ["nativeMessaging", "scripting"],

@@ -24,6 +24,7 @@ jobs:
         with:
           bun-version: 1.5.0
       - run: npm ci
+      - run: node servidor/compatibilidad.js
       - run: bun run lint
       - name: Comparar las mismas pruebas con Node y Bun
         id: medir

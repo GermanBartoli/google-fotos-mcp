@@ -90,6 +90,21 @@ test("La lectura directa devuelve solo los medios de la cuenta simulada", async 
   datos = [["foto"], url];
   assert.equal((await leerFotos({ accion: "archivo", cuenta, id: "foto" })).url, url);
   assert.ok((await leerFotos({ accion: "listar", cuenta: "otra" })).error);
+  assert.match((await leerFotos({ accion: "desconocida", cuenta })).error, /válida/);
+  const devolver = async (resp) => {
+    globalThis.fetch = resp;
+    return leerFotos({ accion: "listar", cuenta });
+  };
+  assert.ok((await devolver(async () => new Response("[]"))).error);
+  assert.ok((await devolver(async () => new Response("[incompleto"))).error);
+  assert.match(
+    (
+      await devolver(async () => {
+        throw Error("desconectado");
+      })
+    ).error,
+    /conexión/,
+  );
 });
 test("Cancelar una respuesta ya cerrada no reemplaza el error de validación", async (t) => {
   const consultar = biblioteca(

@@ -9,6 +9,13 @@
     "node": ">=24"
   },
   "scripts": {
+    "test:bun": "bun test --isolate --no-env-file --no-install ./tests/biblioteca.test.js ./tests/lectura.test.js ./tests/servidor.test.js",
+    "test:node": "node servidor/compatibilidad.js && node --test",
+    "lint": "bun lint --no-script .github/comparar-bun.mjs",
+    "fmt": "bun fmt --no-script --changed=HEAD \"**/*.{js,mjs,ts,tsx}\"",
+    "fmt:check": "bun fmt --no-script --check --changed=HEAD \"**/*.{js,mjs,ts,tsx}\"",
+    "cobertura": "bun run test:bun --coverage",
+    "verificar": "bun run --parallel lint cobertura",
     "test": "node servidor/compatibilidad.js && node --test",
     "start": "node servidor/mcp.js",
     "instalar": "node servidor/instalar.js",
